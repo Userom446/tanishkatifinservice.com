@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tanishka Tifin Service — Pune</title>
+  <meta name="description" content="Tanishka Tifin Service - Fresh home-cooked tiffin plans in Pune. Daily, Weekly, Monthly. Veg & Non-Veg menus." />
+  <!-- Link to external CSS (save as styles.css) -->
+  <link rel="stylesheet" href="tifin.css" />
+  <!-- Google Fonts (optional) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Tanishka Tifin Service</a>
+      <nav class="nav">
+        <button class="nav-toggle" aria-label="toggle navigation">☰</button>
+        <ul class="nav-list">
+          <li><a href="#plans">Plans</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#order">Order</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <h1>Fresh home-cooked tiffins in <span>Pune</span></h1>
+        <p class="lead">Daily, Weekly & Monthly plans. Veg and Non‑Veg menus. Serving all areas of Pune.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#order">Order Now</a>
+          <a class="btn outline" href="#menu">See Menu</a>
+        </div>
+        <p class="note">Call / WhatsApp: <a href="https://wa.me/918055718152" target="_blank" rel="noopener">80557 18152</a></p>
+      </div>
+      <div class="hero-right">
+        <!-- illustrative card -->
+        <div class="card hero-card">
+          <div class="card-body">
+            <h3>Flexible Plans</h3>
+            <p>Choose Daily, Weekly or Monthly. Cancel anytime.</p>
+            <ul class="quick-features">
+              <li>Freshly prepared</li>
+              <li>Hygienic packaging</li>
+              <li>Delivered across Pune</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plans -->
+  <section id="plans" class="plans container">
+    <h2 class="section-title">Choose a Plan</h2>
+    <div class="plans-grid">
+      <!-- Daily Plan -->
+      <article class="plan">
+        <header>
+          <h3>Daily Plan</h3>
+          <p class="price">₹ 120 / day</p>
+        </header>
+        <ul>
+          <li>Fresh hot tiffin delivered daily</li>
+          <li>Flexible pickup/cancel</li>
+          <li>Vegetarian & Non-Veg options</li>
+        </ul>
+        <div class="plan-actions">
+          <button class="btn primary select-plan" data-plan="Daily">Select Daily</button>
+        </div>
+      </article>
+
+      <!-- Weekly Plan -->
+      <article class="plan featured">
+        <header>
+          <h3>Weekly Plan</h3>
+          <p class="price">₹ 700 / week</p>
+        </header>
+        <ul>
+          <li>5 or 6 days per week (you choose)</li>
+          <li>Discounted price vs daily</li>
+          <li>Priority deliveries</li>
+        </ul>
+        <div class="plan-actions">
+          <button class="btn primary select-plan" data-plan="Weekly">Select Weekly</button>
+        </div>
+      </article>
+
+      <!-- Monthly Plan -->
+      <article class="plan">
+        <header>
+          <h3>Monthly Plan</h3>
+          <p class="price">₹ 2800 / month</p>
+        </header>
+        <ul>
+          <li>Best value for regular customers</li>
+          <li>Customizable menu</li>
+          <li>Priority support</li>
+        </ul>
+        <div class="plan-actions">
+          <button class="btn primary select-plan" data-plan="Monthly">Select Monthly</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" class="menu container">
+    <div class="menu-header">
+      <h2 class="section-title">Our Menu</h2>
+      <div class="menu-toggle">
+        <button class="btn small active" data-filter="all">All</button>
+        <button class="btn small" data-filter="veg">Veg</button>
+        <button class="btn small" data-filter="nonveg">Non‑Veg</button>
+
+      </div>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+      <!-- Veg item -->
+      <article class="menu-item" data-type="veg">
+        <h4>Paneer Bhurji</h4>
+        <p>Spiced paneer with roti option</p>
+        <p class="small-price">Included</p>
+        
+      </article>
+
+      <article class="menu-item" data-type="veg">
+        <h4>Vegetable Pulao</h4>
+        <p>Mixed vegetables and basmati rice</p>
+        <p class="small-price">Included</p>
+      </article>
+
+      <!-- Non-Veg item -->
+      <article class="menu-item" data-type="nonveg">
+        <h4>Chicken Curry</h4>
+        <p>Home style chicken curry with masala</p>
+        <p class="small-price">Included</p>
+      </article>
+
+      <article class="menu-item" data-type="nonveg">
+        <h4>Egg Bhurji</h4>
+        <p>Masala scrambled eggs with masala</p>
+        <p class="small-price">Included</p>
+      </article>
+
+      
+      <article class="menu-item" data-type="nonveg">
+        <h4>Egg Bhurji</h4>
+        <p>Masala scrambled eggs with masala</p>
+        <p class="small-price">Included</p>
+      </article>
+
+      
+      <article class="menu-item" data-type="nonveg">
+        <h4>Egg Bhurji</h4>
+        <p>Masala scrambled eggs with masala</p>
+        <p class="small-price">Included</p>
+      </article>
+
+      
+      <article class="menu-item" data-type="nonveg">
+        <h4>Egg Bhurji</h4>
+        <p>Masala scrambled eggs with masala</p>
+        <p class="small-price">Included</p>
+      </article>
+
+      
+      <article class="menu-item" data-type="nonveg">
+        <h4>Egg Bhurji</h4>
+        <p>Masala scrambled eggs with masala</p>
+        <p class="small-price">Included</p>
+      </article>
+
+      
+      <article class="menu-item" data-type="nonveg">
+        <h4>Egg Bhurji</h4>
+        <p>Masala scrambled eggs with masala</p>
+        <p class="small-price">Included</p>
+      </article>
+
+      
+      <article class="menu-item" data-type="nonveg">
+        <h4>Egg Bhurji</h4>
+        <p>Masala scrambled eggs with masala</p>
+        <p class="small-price">Included</p>
+      </article>
+
+      
+      <article class="menu-item" data-type="nonveg">
+        <h4>Egg Bhurji</h4>
+        <p>Masala scrambled eggs with masala</p>
+        <p class="small-price">Included</p>
+      </article>
+
+      
+      <article class="menu-item" data-type="nonveg">
+        <h4>Egg Bhurji</h4>
+        <p>Masala scrambled eggs with masala</p>
+        <p class="small-price">Included</p>
+      </article>
+
+      
+      <article class="menu-item" data-type="nonveg">
+        <h4>Egg Bhurji</h4>
+        <p>Masala scrambled eggs with masala</p>
+        <p class="small-price">Included</p>
+      </article>
+
+      
+      <article class="menu-item" data-type="nonveg">
+        <h4>Egg Bhurji</h4>
+        <p>Masala scrambled eggs with masala</p>
+        <p class="small-price">Included</p>
+      </article>
+
+      
+      <article class="menu-item" data-type="nonveg">
+        <h4>Egg Bhurji</h4>
+        <p>Masala scrambled eggs with masala</p>
+        <p class="small-price">Included</p>
+      </article>
+
+      <!-- more items can be added similarly -->
+    </div>
+  </section>
+
+  <!-- Order / Form -->
+  <section id="order" class="order container">
+    <h2 class="section-title">Place Your Order</h2>
+    <p class="muted">Fill the form and click <strong>Order via WhatsApp</strong> — your order will open in WhatsApp to our number.</p>
+
+    <form id="orderForm" class="order-form" onsubmit="return false;">
+      <div class="form-grid">
+        <!-- Name -->
+        <label class="form-group">
+          <span>Name</span>
+          <input type="text" id="custName" name="name" required placeholder="Your full name" />
+        </label>
+
+        <!-- Phone -->
+        <label class="form-group">
+          <span>Phone</span>
+          <input type="tel" id="custPhone" name="phone" required placeholder="e.g. 9876543210" pattern="[0-9]{10}" />
+        </label>
+
+        <!-- Email -->
+        <label class="form-group">
+          <span>Email</span>
+          <input type="email" id="custEmail" name="email" placeholder="your@mail.com" />
+        </label>
+
+        <!-- Address -->
+        <label class="form-group full">
+          <span>Full Address</span>
+          <textarea id="custAddress" name="address" required placeholder="Home / building / street / area, Pune" rows="3"></textarea>
+        </label>
+
+        <!-- Selected plan (filled by JS) -->
+        <label class="form-group">
+          <span>Selected Plan</span>
+          <input type="text" id="selectedPlan" name="plan" readonly placeholder="Pick a plan above or type" />
+        </label>
+
+        <!-- Menu preference -->
+        <label class="form-group">
+          <span>Menu Preference</span>
+          <select id="menuPref" name="menupref">
+            <option value="Veg">Veg</option>
+            <option value="Non-Veg">Non‑Veg</option>
+            <option value="Mixed">Mixed</option>
+          </select>
+        </label>
+
+        <!-- Notes -->
+        <label class="form-group full">
+          <span>Special instructions (optional)</span>
+          <textarea id="notes" name="notes" placeholder="E.g. No onion, delivery time preferences" rows="2"></textarea>
+        </label>
+      </div>
+
+      <div class="form-actions">
+        <!-- Order via WhatsApp button will construct a message and open WhatsApp -->
+        <button id="whatsappOrderBtn" class="btn primary">Order via WhatsApp</button>
+        <button id="resetBtn" type="reset" class="btn outline">Reset</button>
+      </div>
+
+      <p class="muted small">We serve <strong>all areas of Pune</strong>. For any questions call/WhatsApp: <a href="https://wa.me/918055718152" target="_blank" rel="noopener">80557 18152</a></p>
+    </form>
+  </section>
+
+  <!-- About / Footer -->
+  <section id="about" class="about container">
+    <h2 class="section-title">About Tanishka Tifin Service</h2>
+    <p>We are a local Pune tiffin service offering fresh, hygienic meals prepared daily. Our mission is to provide tasty, affordable, and convenient tiffins to working professionals and families across Pune.</p>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Tanishka Tifin Service — Serving Pune. WhatsApp: <a href="https://wa.me/918055718152">80557 18152</a></p>
+    </div>
+  </footer>
+
+  <!-- Link to external JS (save as script.js) -->
+  <script src="tifin.js"></script>
+
+
+
+
+
+
+</body>
+</html>
